@@ -1,0 +1,704 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "hDLJdTFpHl5wPQFIssLm5",
+      "type": "text",
+      "x": 222.66677856445312,
+      "y": 56.000038146972656,
+      "width": 410.999755859375,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a1",
+      "roundness": null,
+      "seed": 270509506,
+      "version": 334,
+      "versionNonce": 2058083084,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1766296489322,
+      "link": null,
+      "locked": false,
+      "text": "to lock you dependencies that you install \n  run command :crewai install \n  it will create uv lock file ",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "to lock you dependencies that you install \n  run command :crewai install \n  it will create uv lock file ",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "UtW-OmsGLMLsIWlE3rVBr",
+      "type": "freedraw",
+      "x": 357.3333435058594,
+      "y": 185.33334350585938,
+      "width": 0.0001,
+      "height": 0.0001,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 10,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a7",
+      "roundness": null,
+      "seed": 1094571842,
+      "version": 5,
+      "versionNonce": 1783405506,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1766256253027,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0001,
+          0.0001
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "ZyxWQ-unh4WdDVvRIkHgi",
+      "type": "text",
+      "x": 163,
+      "y": 140.00000000000003,
+      "width": 8.539993286132812,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 10,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a8",
+      "roundness": null,
+      "seed": 27565982,
+      "version": 3,
+      "versionNonce": 412864542,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1766256279358,
+      "link": null,
+      "locked": false,
+      "text": "1",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "srnsFFvB2OjbikJ6rp8eC",
+      "type": "freedraw",
+      "x": 375.3333435058594,
+      "y": 89.33333333333336,
+      "width": 124,
+      "height": 21.333343505859375,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 50,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aJ",
+      "roundness": null,
+      "seed": 838300290,
+      "version": 117,
+      "versionNonce": 1457614110,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1766257407090,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.666656494140625,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          25.333343505859375,
+          0
+        ],
+        [
+          30.666656494140625,
+          0
+        ],
+        [
+          32.666656494140625,
+          0
+        ],
+        [
+          38,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          45.333343505859375,
+          0
+        ],
+        [
+          52.666656494140625,
+          0
+        ],
+        [
+          55.333343505859375,
+          0
+        ],
+        [
+          63.333343505859375,
+          0
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          76.66665649414062,
+          0
+        ],
+        [
+          83.33334350585938,
+          -0.666656494140625
+        ],
+        [
+          89.33334350585938,
+          -2
+        ],
+        [
+          92,
+          -2
+        ],
+        [
+          94,
+          -2
+        ],
+        [
+          96.66665649414062,
+          -2
+        ],
+        [
+          99.33334350585938,
+          -2
+        ],
+        [
+          102,
+          -2
+        ],
+        [
+          104,
+          -2
+        ],
+        [
+          106.66665649414062,
+          -2
+        ],
+        [
+          109.33334350585938,
+          -2
+        ],
+        [
+          110.66665649414062,
+          -2
+        ],
+        [
+          111.33334350585938,
+          -1.3333282470703125
+        ],
+        [
+          114,
+          0.6666717529296875
+        ],
+        [
+          115.33334350585938,
+          4
+        ],
+        [
+          116.66665649414062,
+          6.6666717529296875
+        ],
+        [
+          120,
+          12.66668701171875
+        ],
+        [
+          121.33334350585938,
+          17.333343505859375
+        ],
+        [
+          121.33334350585938,
+          19.333343505859375
+        ],
+        [
+          120,
+          19.333343505859375
+        ],
+        [
+          117.33334350585938,
+          19.333343505859375
+        ],
+        [
+          115.33334350585938,
+          19.333343505859375
+        ],
+        [
+          110,
+          19.333343505859375
+        ],
+        [
+          104.66665649414062,
+          19.333343505859375
+        ],
+        [
+          99.33334350585938,
+          19.333343505859375
+        ],
+        [
+          94.66665649414062,
+          19.333343505859375
+        ],
+        [
+          92.66665649414062,
+          19.333343505859375
+        ],
+        [
+          86.66665649414062,
+          17.333343505859375
+        ],
+        [
+          84.66665649414062,
+          17.333343505859375
+        ],
+        [
+          79.33334350585938,
+          14.66668701171875
+        ],
+        [
+          74.66665649414062,
+          14.66668701171875
+        ],
+        [
+          70,
+          13.333343505859375
+        ],
+        [
+          67.33334350585938,
+          13.333343505859375
+        ],
+        [
+          66.66665649414062,
+          12
+        ],
+        [
+          65.33334350585938,
+          11.333343505859375
+        ],
+        [
+          64,
+          11.333343505859375
+        ],
+        [
+          61.333343505859375,
+          11.333343505859375
+        ],
+        [
+          50.666656494140625,
+          3.333343505859375
+        ],
+        [
+          48,
+          2
+        ],
+        [
+          45.333343505859375,
+          2
+        ],
+        [
+          41.333343505859375,
+          -1.3333282470703125
+        ],
+        [
+          40,
+          -1.3333282470703125
+        ],
+        [
+          38,
+          -1.3333282470703125
+        ],
+        [
+          35.333343505859375,
+          -1.3333282470703125
+        ],
+        [
+          30.666656494140625,
+          -1.3333282470703125
+        ],
+        [
+          25.333343505859375,
+          -1.3333282470703125
+        ],
+        [
+          22.666656494140625,
+          -1.3333282470703125
+        ],
+        [
+          20,
+          -1.3333282470703125
+        ],
+        [
+          17.333343505859375,
+          -1.3333282470703125
+        ],
+        [
+          12.666656494140625,
+          -1.3333282470703125
+        ],
+        [
+          10,
+          -1.3333282470703125
+        ],
+        [
+          4.666656494140625,
+          -1.3333282470703125
+        ],
+        [
+          2,
+          -1.3333282470703125
+        ],
+        [
+          -0.666656494140625,
+          -1.3333282470703125
+        ],
+        [
+          -2.666656494140625,
+          -1.3333282470703125
+        ],
+        [
+          -2.666656494140625,
+          -0.666656494140625
+        ],
+        [
+          -1.333343505859375,
+          -0.666656494140625
+        ],
+        [
+          1.333343505859375,
+          0.6666717529296875
+        ],
+        [
+          4,
+          3.333343505859375
+        ],
+        [
+          6.666656494140625,
+          4.6666717529296875
+        ],
+        [
+          10.666656494140625,
+          6
+        ],
+        [
+          11.333343505859375,
+          7.333343505859375
+        ],
+        [
+          14,
+          8.66668701171875
+        ],
+        [
+          16.666656494140625,
+          10
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          26.666656494140625,
+          10
+        ],
+        [
+          30.666656494140625,
+          10.66668701171875
+        ],
+        [
+          31.333343505859375,
+          12
+        ],
+        [
+          34,
+          12
+        ],
+        [
+          36.666656494140625,
+          12
+        ],
+        [
+          39.333343505859375,
+          12
+        ],
+        [
+          41.333343505859375,
+          12
+        ],
+        [
+          46,
+          12
+        ],
+        [
+          48.666656494140625,
+          12
+        ],
+        [
+          51.333343505859375,
+          12
+        ],
+        [
+          54,
+          12
+        ],
+        [
+          56.666656494140625,
+          12
+        ],
+        [
+          61.333343505859375,
+          12
+        ],
+        [
+          64.66665649414062,
+          12
+        ],
+        [
+          66,
+          12
+        ],
+        [
+          70.66665649414062,
+          12
+        ],
+        [
+          73.33334350585938,
+          12
+        ],
+        [
+          76,
+          12
+        ],
+        [
+          78,
+          12
+        ],
+        [
+          79.33334350585938,
+          12
+        ],
+        [
+          82,
+          12
+        ],
+        [
+          84,
+          12
+        ],
+        [
+          85.33334350585938,
+          11.333343505859375
+        ],
+        [
+          86.66665649414062,
+          10.66668701171875
+        ],
+        [
+          88.66665649414062,
+          10.66668701171875
+        ],
+        [
+          91.33334350585938,
+          10.66668701171875
+        ],
+        [
+          92.66665649414062,
+          9.333343505859375
+        ],
+        [
+          93.33334350585938,
+          8
+        ],
+        [
+          96,
+          8
+        ],
+        [
+          99.33334350585938,
+          4.6666717529296875
+        ],
+        [
+          100.66665649414062,
+          3.333343505859375
+        ],
+        [
+          101.33334350585938,
+          2.6666717529296875
+        ],
+        [
+          102.66665649414062,
+          1.333343505859375
+        ],
+        [
+          106,
+          0
+        ],
+        [
+          107.33334350585938,
+          -0.666656494140625
+        ],
+        [
+          107.33334350585938,
+          -0.666656494140625
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "-ali-gjZ0cUpB-SEuFb-Q",
+      "type": "freedraw",
+      "x": 220.66668701171875,
+      "y": 62.000005086263045,
+      "width": 0.0001,
+      "height": 0.0001,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 50,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aK",
+      "roundness": null,
+      "seed": 907883394,
+      "version": 3,
+      "versionNonce": 1449515486,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1766257411769,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0001,
+          0.0001
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "4BJonj2VlE9CtpkuPL4YP",
+      "type": "text",
+      "x": 243.33334350585938,
+      "y": 218.00006103515625,
+      "width": 871.855224609375,
+      "height": 160,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aN",
+      "roundness": null,
+      "seed": 559449758,
+      "version": 139,
+      "versionNonce": 838016862,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1766257529100,
+      "link": null,
+      "locked": false,
+      "text": "but the required library for CrewAI to communicate with Google's API isn't installed in your virtual environment.\n\nThe Fix\nRun this command in your terminal to install the necessary provider:\n\nBash\n\nuv add \"crewai[google-genai]\"",
+      "fontSize": 16,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "but the required library for CrewAI to communicate with Google's API isn't installed in your virtual environment.\n\nThe Fix\nRun this command in your terminal to install the necessary provider:\n\nBash\n\nuv add \"crewai[google-genai]\"",
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
