@@ -1,0 +1,166 @@
+Running the Crew
+Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
++-------------------------- Crew Execution Started ---------------------------+
+|                                                                             |
+|  Crew Execution Started                                                     |
+|  Name: crew                                                                 |
+|  ID: 8412d955-5281-4316-bd2d-23be4b8edf9a                                   |
+|  Tool Args:                                                                 |
+|                                                                             |
+|                                                                             |
++-----------------------------------------------------------------------------+
+
+[CrewAIEventsBus] Sync handler error in on_agent_logs_started: 'charmap' codec 
+can't encode character '\U0001f680' in position 0: character maps to 
+<undefined>
+ERROR:root:Google Gemini API error: 400 - API key not valid. Please pass a valid API key.
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}[0m
++--------------------------------- LLM Error ---------------------------------+
+|                                                                             |
+|  [CrewAIEventsBus] Sync handler error in on_llm_call_failed: 'charmap' codec 
+can't encode character '\u274c' in position 0: character maps to <undefined>
+[CrewAIEventsBus] Sync handler error in on_agent_logs_started: 'charmap' codec 
+can't encode character '\U0001f680' in position 0: character maps to 
+<undefined>
+ERROR:root:Google Gemini API error: 400 - API key not valid. Please pass a valid API key.
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}[0m
+[CrewAIEventsBus] Sync handler error in on_llm_call_failed: 'charmap' codec 
+can't encode character '\U0001f680' in position 0: character maps to 
+<undefined>
+[CrewAIEventsBus] Sync handler error in on_agent_logs_started: 'charmap' codec 
+can't encode character '\U0001f680' in position 0: character maps to 
+<undefined>
+ERROR:root:Google Gemini API error: 400 - API key not valid. Please pass a valid API key.
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}[0m
+Traceback (most recent call last):
+  File "C:\Crewai_learning\research_crew\src\research_crew\main.py", line 29, in run
+    ResearchCrew().crew().kickoff(inputs=inputs)
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\crew.py", line 714, in kickoff
+[CrewAIEventsBus] Sync handler error in on_llm_call_failed: 'charmap' codec 
+    result = self._run_sequential_process()
++-can't encode character '\U0001f680'------------------------------ Task Failure ------------------------------- in position 0-+
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\crew.py", line 1073, in _run_sequential_process
+|                                                                             |: character maps to 
+
+    return self._execute_tasks(self.tasks)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\crew.py", line 1159, in _execute_tasks
+|<  undefinedTask Failed                                                              >  
+|
+    task_output = task.execute_sync(
+                  ^^^^^^^^^^^^^^^^^^
+[|CrewAIEventsBus  ]Name: research_task Sync handler error in on_crew_failed:                                                         |
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\task.py", line 458, in execute_sync
+|'charmap'   codec can't 
+    return self._execute_core(agent, context, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+encode character Agent: '\U0001f680'AI LLMs Senior Data Researcher in position                                       0|
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\task.py", line 695, in _execute_core
+|: character maps to                                                                              <|
+    raise e  # Re-raise the exception after emitting the event
+undefined|>  
+    ^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\task.py", line 626, in _execute_core
+    result = agent.execute_task(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\agent\core.py", line 423, in execute_task
+Tool Args:                                                                 |
+|                                                                             |
+    result = self.execute_task(task, context, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\agent\core.py", line 423, in execute_task
+|                                                                             |
++-----------------------------------------------------------------------------+
+
+    result = self.execute_task(task, context, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\agent\core.py", line 422, in execute_task
+    raise e
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\agent\core.py", line 389, in execute_task
+    result = self._execute_without_timeout(task_prompt, task)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\agent\core.py", line 485, in _execute_without_timeout
+    return self.agent_executor.invoke(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\agents\crew_agent_executor.py", line 192, in invoke
+    formatted_answer = self._invoke_loop()
+                       ^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\agents\crew_agent_executor.py", line 303, in _invoke_loop
+    raise e
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\agents\crew_agent_executor.py", line 233, in _invoke_loop
+    answer = get_llm_response(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\utilities\agent_utils.py", line 276, in get_llm_response
+    raise e
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\utilities\agent_utils.py", line 268, in get_llm_response
+    answer = llm.call(
+             ^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\llms\providers\gemini\completion.py", line 270, in call
+    return self._handle_completion(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\llms\providers\gemini\completion.py", line 779, in _handle_completion
+    raise e from e
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\crewai\llms\providers\gemini\completion.py", line 768, in _handle_completion
+    response = self.client.models.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\google\genai\models.py", line 5056, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\google\genai\models.py", line 3843, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\google\genai\_api_client.py", line 1331, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\google\genai\_api_client.py", line 1167, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\tenacity\__init__.py", line 477, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\tenacity\__init__.py", line 378, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\tenacity\__init__.py", line 420, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\tenacity\__init__.py", line 187, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhir\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhir\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\tenacity\__init__.py", line 480, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\google\genai\_api_client.py", line 1144, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Crewai_learning\research_crew\.venv\Lib\site-packages\google\genai\errors.py", line 108, in raise_for_response
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Crewai_learning\research_crew\.venv\Scripts\run_crew.exe\__main__.py", line 10, in <module>
+  File "C:\Crewai_learning\research_crew\src\research_crew\main.py", line 31, in run
+    raise Exception(f"An error occurred while running the crew: {e}")
+Exception: An error occurred while running the crew: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}
+An error occurred while running the crew: Command '['uv', 'run', 'run_crew']' returned non-zero exit status 1.
+
+crewai run > error_log_2.txt 2>&1
